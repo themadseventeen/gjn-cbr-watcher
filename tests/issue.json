@@ -1,0 +1,39 @@
+{
+  "status": "OK",
+  "data": {
+    "id": "0FCWYsUo1gof",
+    "author_id": "108390913",
+    "project_id": "TVBG4OKVNV",
+    "created_at": 1767730531,
+    "last_affected_ts": 1767976549,
+    "state": "OPEN",
+    "language": "en",
+    "description": "(repost)(sim) RWR not working consistently\nThe STEPS i have already provided, are as listed: Play air sim, load in to team A as 14.3 plane specifically any variant of the RAFALE or EF new or old, play the game, wait until you die to missile/plane that doesn't provide a RWR return. Replay files are in historical section as .wrpl is not able to be posted in game logs, game logs have also been provided.\n\n(repost) In the air sim mode RWR at top tier is very inconsistent. There doesn't seem to be any specific commonalities in situations and narrowing it down is difficult. The most common combination that triggers this issue seems to be when playing any variant of either the Rafale or EF2K on team A (blufor). Throughout the match more and more enemies will no longer present any notification to your RWR including missile seekers. Though it should be mentioned that occurrences of many planes on team B (redfor) have had this as well specifically both the Rafale and EF2K as well as Su30s and others. Sometimes the enemies radar will provide a return but not their missiles, sometimes neither radar nor missiles will provide a return, and sometimes there will be no return until well after the missile pitbulled after it should have given a warning.\n\nProvided is links to multiple clips including sensor view showing the missile tracking out of deadzone. The easiest way we can prove that this is not a deadzone RWR launch is providing clips of it occurring on planes that have %100 RWR coverage. Sometimes MAWS will be triggered allowing reaction of some sort if the missile was launched in close range, though this can be inconsistent as well.\n\nEF Fgr 4 playlist: https://www.youtube.com/playlist?list=PLuFcVu82pdBvYQh6c1BvJiJKylZS6oVv7\nEF Fgr 4: https://www.youtube.com/watch?v=tEh-h5TXklk\nEF Fgr 4 with sensor view: https://www.youtube.com/watch?v=bv03D8Ig-ZA https://www.youtube.com/watch?v=9URXm_i0x5c\nRafale with MAWS no RWR: https://www.youtube.com/watch?v=KhT44pG_6EM\nF2 sensor view: https://www.youtube.com/watch?v=eRt9QS3-PsE\nEF Fgr 4 MAWS an no RWR: https://www.youtube.com/watch?v=m23vtGdI2-c https://www.youtube.com/watch?v=m1_o2ww83DU\nItalian EF on Team B MAWS no RWR: https://www.youtube.com/watch?v=JizvBeGeYfc https://www.youtube.com/watch?v=U09ur4dxZvw",
+    "fields": {
+      "version": ["2.53.0.42"],
+      "category": ["AIRCRAFT"],
+      "platform": ["win64"],
+      "screenshots_mandatory": [
+        "AOwcGi3D7BCxSgN1331pMIeu",
+        "rtqCjLPyTeXodl6wjzD4UDoi",
+        "OhwYM2xXVQh2clYAXTlXE5Id",
+        "rjKWldz3ecfhZcA100D6gWIw"
+      ]
+    },
+    "labels": ["acknowledged"],
+    "users_affected_count": 78,
+    "users_viewed_count": 126,
+    "comments_count": 6,
+    "project_name": "warthunder",
+    "detectedLang": "en",
+    "hasUnshownPrivateFields": true,
+    "permissions": {},
+    "author": { "id": "108390913", "nick": "TFS_64Mustang" },
+    "viewer": {
+      "isAffected": false,
+      "isSubscribed": false,
+      "hasUnreadUpdates": false
+    },
+    "uri": "https://community.gaijin.net/p/warthunder/i/0FCWYsUo1gof"
+  }
+}

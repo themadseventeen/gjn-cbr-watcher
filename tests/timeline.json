@@ -1,0 +1,54 @@
+{
+  "status": "OK",
+  "data": {
+    "hasMore": false,
+    "list": [
+      "5qaRIOzQp29Ik5o3uaZf",
+      "BdmcU7aHIkAMzXezfMPd",
+      "BDXJBcHjBReAWFuqFq2Z",
+      "FNxpahnM6UrJVkMc8Xco"
+    ],
+    "data": {
+      "5qaRIOzQp29Ik5o3uaZf": {
+        "id": "5qaRIOzQp29Ik5o3uaZf",
+        "issue_id": "RLsnyaCX8G32",
+        "type": "COMMENT",
+        "date": 1768377971,
+        "is_deleted": false,
+        "meta": { "commentId": "nV5iuP800QoQQVBqal9vLZI6" },
+        "author_id": "-2.1"
+      },
+      "BdmcU7aHIkAMzXezfMPd": {
+        "id": "BdmcU7aHIkAMzXezfMPd",
+        "issue_id": "RLsnyaCX8G32",
+        "type": "LABEL",
+        "date": 1768377974,
+        "is_deleted": false,
+        "meta": { "next": ["duplicate"], "prev": [] },
+        "author_id": "-2.1"
+      },
+      "BDXJBcHjBReAWFuqFq2Z": {
+        "id": "BDXJBcHjBReAWFuqFq2Z",
+        "issue_id": "RLsnyaCX8G32",
+        "type": "STATE",
+        "date": 1768377975,
+        "is_deleted": false,
+        "meta": {
+          "next": { "lock": "HARD", "state": "CLOSED" },
+          "prev": { "state": "OPEN" }
+        },
+        "author_id": "-2.1"
+      },
+      "FNxpahnM6UrJVkMc8Xco": {
+        "id": "FNxpahnM6UrJVkMc8Xco",
+        "issue_id": "RLsnyaCX8G32",
+        "type": "CONVERSATION_LOCK",
+        "date": 1768377977,
+        "is_deleted": false,
+        "meta": { "next": { "lock": "HARD" }, "prev": {} },
+        "author_id": "-2.1"
+      }
+    },
+    "authors": {}
+  }
+}
